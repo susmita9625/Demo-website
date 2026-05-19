@@ -1,2 +1,2 @@
-# Dome-website
+# Demo-website
 A demo website showcasing my development skills
